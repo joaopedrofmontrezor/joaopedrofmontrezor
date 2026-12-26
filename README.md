@@ -24,7 +24,7 @@
 <tr>
 <td width="55%" valign="top">
 
-Tenho **19 anos** e curso o **4º semestre de Desenvolvimento de Software Multiplataforma na FATEC Matão**.
+Tenho **19 anos** e curso o **5º semestre de Desenvolvimento de Software Multiplataforma na FATEC Matão**.
 
 Gosto de construir **sistemas completos**: modelo o banco, escrevo a API, desenho a interface e coloco no ar. Meus projetos nascem de problemas reais que vi de perto — a agenda de uma barbearia, o fechamento financeiro de uma arena de futevôlei, o caixa de um restaurante de família.
 
